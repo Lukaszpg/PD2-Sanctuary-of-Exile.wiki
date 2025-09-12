@@ -1,0 +1,30 @@
+## Mythic Orb
+
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/1f382708-2692-4d71-b46e-d5da07670733" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T1-T4 Maps
+* Uber Ancients
+* Lucion chests
+* Shadow of Mendeln map event
+* Treasure Fallen map event
+
+For additional recipes check https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#mythic-orb
+
+## Divine Orb
+
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/9f7f839a-1b9a-45cf-b42a-4198660dac3f" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T1-T4 Maps
+* Uber Ancients
+* Lucion chests
+* Shadow of Mendeln map event
+* Treasure Fallen map event
+
+For additional recipes check https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#divine-orb.
+
