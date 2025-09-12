@@ -102,6 +102,19 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 * Rare T4 dungeons can be now re-rolled with Infused Horadrim Orb
 
 ## Cain's Wisdom
+
 * Small Magic Charm + Twisted Essence of Suffering + Charged Essence of Hatred + Burning Essence of Terror + Festering Essence of Destruction = Cain's Wisdom (additional exp affix, 200-250% range)
 * Cain's Wisdom + Demonic Cube = Re-rolled Cain's Wisdom
 * Cain's Wisdom + Annihilus = Annihilus with +250% exp affix
+
+## Jeweller's Prism
+
+* Regular/Mythic Magic jewel + Jeweller's Prism = Rare Regular/Mythic jewel
+
+## Mythical Jewel re-rolling
+
+* Magic/Rare Mythical Jewels can be re-rolled with 3x perfect gem. Preserves the item level
+
+## Sacred Orb
+
+* _REDACTED_ + Sacred Orb = Sacred Orb of _REDACTED_
