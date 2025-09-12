@@ -7,6 +7,13 @@
 
 Used only in additional recipes.
 
+## Jeweller's Prism
+
+<img width="996" height="248" alt="image" src="https://github.com/user-attachments/assets/3da16192-29ea-4386-8991-673030fcba94" />
+
+**Drop source:** 
+* Bought from vendors for 1 milion
+
 ## Exalted Orb
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/1aa1fd0a-4356-4ca2-b861-68445cfe678c" />
