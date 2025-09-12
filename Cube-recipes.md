@@ -99,7 +99,7 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 * Rare T4 dungeons can be now re-rolled with Infused Horadrim Orb
 
-## Cain's Wisdom - new unique small charm
+## Cain's Wisdom
 * Small Magic Charm + Twisted Essence of Suffering + Charged Essence of Hatred + Burning Essence of Terror + Festering Essence of Destruction = Cain's Wisdom (additional exp affix, 200-250% range)
 * Cain's Wisdom + Demonic Cube = Re-rolled Cain's Wisdom
 * Cain's Wisdom + Annihilus = Annihilus with +250% exp affix
