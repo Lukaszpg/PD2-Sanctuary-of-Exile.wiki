@@ -1,3 +1,16 @@
+## Exalted Orb
+
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/1aa1fd0a-4356-4ca2-b861-68445cfe678c" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T1-T2 Maps
+* A5 Normal -> A5 Hell
+* Treasure Fallen map event
+
+For additional recipes check [Cube Recipes#Exalted Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#exalted-orb).
+
 ## Mythic Orb
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/1f382708-2692-4d71-b46e-d5da07670733" />
@@ -5,10 +18,8 @@
 **Max stack:** 50
 
 **Drop source:** 
-* T1-T4 Maps
-* Uber Ancients
-* Lucion chests
-* Shadow of Mendeln map event
+* T1-T2 Maps
+* A5 Normal -> A5 Hell
 * Treasure Fallen map event
 
 For additional recipes check [Cube Recipes#Mythic Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#mythic-orb).
@@ -28,3 +39,13 @@ For additional recipes check [Cube Recipes#Mythic Orb](https://github.com/Lukasz
 
 For additional recipes check [Cube Recipes#Divine Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#divine-orb).
 
+## Sacred Orb
+
+<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/d5fcf042-4335-43ed-835f-48357f93e111" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T4 Dungeons
+
+For additional recipes check [Cube Recipes#Sacred Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#sacred-orb).
