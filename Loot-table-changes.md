@@ -7,6 +7,11 @@ This section will describe all the relevant changes and differences from Vanilla
 * Key of Hate drop rate from Summoner and Bloodwitch is 1:9
 * Key of Destruction drop rate from Nihlathak and Izual is 1:9
 * Countness always drops three runes
+* Twisted essence of suffering drop rate from Hell Andariel is 1:25 (Quest - 1:15)
+* Twisted essence of suffering drop rate from Hell Duriel is 1:25 (Quest - 1:17)
+* Charged Essence of Hatred drop rate from Hell Mephisto is 1:24 (Quest - 1:20)
+* Burning Essence of Terror drop rate from Hell Diablo is 1:24 (Quest - 1:20)
+* Festering Essence of Destruction drop rate from Hell Baal is 1:24 (Quest - 1:20)
 
 # Project Diablo 2 specific items
 
