@@ -7,6 +7,8 @@
 You can now remove any item socket contents while preserving said content using Larzuk's Mallus (item sold by Larzuk in any act for 250k gold).
 * Larzuk’s Malus + Socketed Item = Used item with socket contents removed (preserves the contents)
 
+Works with all socketable items, including **RUNEWORDS**.
+
 ## Rune downgrading
 
 Runes can be downgraded to a rune of lower tier using below recipes. All runes can be in stacked or non-stacked form.
