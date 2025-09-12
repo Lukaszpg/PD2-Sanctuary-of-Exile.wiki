@@ -57,6 +57,24 @@ For additional recipes check [Cube Recipes#Mythic Orb](https://github.com/Lukasz
 
 For additional recipes check [Cube Recipes#Divine Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#divine-orb).
 
+## Charsi's Crafting Box
+
+<img width="1134" height="288" alt="image" src="https://github.com/user-attachments/assets/767524aa-c70f-42a4-a153-9c72f2014ab0" />
+
+**Drop source:** 
+* A1-A5 Hell
+* T1-T4 Maps
+* Treasure Fallen Map Event
+
+## Gheed's Curious Box
+
+<img width="1128" height="246" alt="image" src="https://github.com/user-attachments/assets/fa78c8c6-d10b-4394-aa20-29eb38e01ce2" />
+
+**Drop source:** 
+* A1-A5 Hell
+* T1-T4 Maps
+* Treasure Fallen Map Event
+
 ## Sacred Orb
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/d5fcf042-4335-43ed-835f-48357f93e111" />
