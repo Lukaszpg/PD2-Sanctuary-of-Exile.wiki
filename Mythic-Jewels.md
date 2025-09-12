@@ -2,7 +2,7 @@
 
 New socketables have been introduced to the game - Mythic Jewels. This is Hell only drop that has an exclusive tier of affixes. These affixes have higher values than the best tier found on regular jewels. Some of the below affixes may not be even found on regular jewels.
 
-## New mythic exclusive prefixes:
+## New mythic exclusive prefixes
 
 * Impenetrable - defence +[79-92]
 * Merciless - damage +% [51-60]
@@ -20,7 +20,7 @@ New socketables have been introduced to the game - Mythic Jewels. This is Hell o
 * Masterstroke - hp on kill +[4-6]
 * Hemorrhaging - open wound chance [9-9]%, open wounds damage +[157-187]
 
-## New mythic exclusive suffixes:
+## New mythic exclusive suffixes
 
 * of Infamy - attack speed +[20-20]%
 * of Temper - damage max +[21-25]
