@@ -1,3 +1,12 @@
+## Eternal Coin 
+
+<img width="728" height="282" alt="image" src="https://github.com/user-attachments/assets/ce236a1b-1da6-4c62-8952-36a4d79f5135" />
+
+**Drop source:** 
+* Bought from vendors for 250k
+
+Used only in additional recipes.
+
 ## Exalted Orb
 
 <img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/1aa1fd0a-4356-4ca2-b861-68445cfe678c" />
