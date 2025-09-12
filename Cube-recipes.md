@@ -15,6 +15,11 @@ Runes can be downgraded to a rune of lower tier using below recipes. All runes c
 * Um to Ber + Key = 1x lower rune
 * Sur to Zod + 1x Eternal Coin = 1x lower rune
 
+
+## Exalted Orb
+* Normal/superior/magic/rare non-corrupted base item + Exalted Orb = Set Item on that item base
+* Magic/rare non-corrupted amulet/ring + Exalted Orb = Set Jewellery Item
+
 ## Mythic orb
 
 * Base/Exceptional Normal/superior/magic/rare non-corrupted base item + Mythic Orb = Unique Item on that item base
