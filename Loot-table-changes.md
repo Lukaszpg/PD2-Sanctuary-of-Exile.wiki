@@ -1,6 +1,16 @@
 This section will describe all the relevant changes and differences from Vanilla PD2 and Single Player+.
 
-## Drop rate changes
+# General drop rate changes
+
+* Runes are 5 times less likely to downgrade to lower tier during drop generation in Hell LoD content and T1-T3 maps
+* Key of Terror drop rate from Countness and Blood Raven is 1:9
+* Key of Hate drop rate from Summoner and Bloodwitch is 1:9
+* Key of Destruction drop rate from Nihlathak and Izual is 1:9
+
+
+# Project Diablo 2 specific items
+
+## General drop rate changes
 
 * Demonic Cube has increased drop rate - 1:1000 in Hell
 * Larzuk Puzzle Piece has increased drop rate - 1:1000 in Hell
@@ -13,9 +23,16 @@ This section will describe all the relevant changes and differences from Vanilla
 * WSS in corrupted zones has 1:25 drop rate (from 1:300)
 * Unique map drop rate from monsters has increased drop rate to 1:7500
 * Unique map drop rate from bosses has increased drop rate to 1:600
+
+## Uber materials drop rate changes
+
 * Rathma Jawbone has increased drop rate in Hell to 1:1000
 * Demonic Insignia from Abaddon, Pit of Acheron, Infernal Pit monsters has increased drop rate in Hell to 1:200
 * Talisman of Transgression from corrupted zones enemies has increased drop rate to 1:350
 * Flesh of Malic from demon enemies has increased drop rate to 1:1000
-* Runes are 5 times less likely to downgrade to lower tier during drop generation in Hell LoD content and T1-T3 maps
 * Uber Ancients keys in maps have 1:1000 drop rate
+* Pure Demonic Essence drop rate from map bosses was increased to 1:9
+* Prime Evil Soul drop rate from Mephisto was increased to 1:19
+* Prime Evil Soul drop rate from Diablo was increased to 1:16
+* Prime Evil Soul drop rate from Baal was increased to 1:16
+* 
