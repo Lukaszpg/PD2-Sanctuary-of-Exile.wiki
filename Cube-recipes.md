@@ -1,5 +1,3 @@
-# Cube recipes
-
 ## Larzuk's Puzzle Piece & Box Socketing changes
 
 * Larzuk's Puzzle Piece and Box can be used ro re-roll the number of sockets on an item, destroying the contents of the sockets
