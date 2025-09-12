@@ -89,3 +89,7 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 * 2x Larzuk's Puzzle Piece + Eternal Coin = Larzuk's Puzzle Box
 * Divine Orb + Coin = 2x Mythical Orb (works with up to 25 divine orbs per single recipe)
 * 3x Exalted Orb + Coin = Mythical Orb (works with 3,6,9...48 Exalted Orbs)
+
+## Dungeon maps
+
+* Rare T4 dungeons can be now re-rolled with Infused Horadrim Orb
