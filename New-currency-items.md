@@ -11,7 +11,7 @@
 * Shadow of Mendeln map event
 * Treasure Fallen map event
 
-For additional recipes check https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#mythic-orb
+For additional recipes check [Cube Recipes#Mythic Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#mythic-orb).
 
 ## Divine Orb
 
@@ -26,5 +26,5 @@ For additional recipes check https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/
 * Shadow of Mendeln map event
 * Treasure Fallen map event
 
-For additional recipes check https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#divine-orb.
+For additional recipes check [Cube Recipes#Divine Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#divine-orb).
 
