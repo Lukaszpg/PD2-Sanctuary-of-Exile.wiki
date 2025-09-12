@@ -1,4 +1,4 @@
-## Zone changes
+# Zone changes
 
 Handful of Hell difficulty zones had their density increased. Below zones will now have triple density and 5 additional unique mob packs on average:
 
