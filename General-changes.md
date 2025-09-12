@@ -18,3 +18,4 @@ This section will describe all the relevant changes and differences from Vanilla
 * Talisman of Transgression from corrupted zones enemies has increased drop rate to 1:350
 * Flesh of Malic from demon enemies has increased drop rate to 1:1000
 * Runes are 5 times less likely to downgrade to lower tier during drop generation in Hell LoD content and T1-T3 maps
+* Uber Ancients keys in maps have 1:1000 drop rate
