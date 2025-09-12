@@ -7,6 +7,8 @@
 
 Used only in additional recipes.
 
+For recipes check [Cube Recipes](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes).
+
 ## Jeweller's Prism
 
 <img width="996" height="248" alt="image" src="https://github.com/user-attachments/assets/3da16192-29ea-4386-8991-673030fcba94" />
