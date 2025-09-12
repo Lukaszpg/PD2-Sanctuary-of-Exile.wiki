@@ -1,3 +1,5 @@
+# Armor and weapon changes
+
 # Charm changes
 
 # Jewel changes
