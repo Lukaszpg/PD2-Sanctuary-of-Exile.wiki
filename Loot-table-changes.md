@@ -1,12 +1,12 @@
 This section will describe all the relevant changes and differences from Vanilla PD2 and Single Player+.
 
-# General drop rate changes
+# Vanilla diablo 2 items drop changes
 
 * Runes are 5 times less likely to downgrade to lower tier during drop generation in Hell LoD content and T1-T3 maps
 * Key of Terror drop rate from Countness and Blood Raven is 1:9
 * Key of Hate drop rate from Summoner and Bloodwitch is 1:9
 * Key of Destruction drop rate from Nihlathak and Izual is 1:9
-
+* Countness always drops three runes
 
 # Project Diablo 2 specific items
 
@@ -35,4 +35,5 @@ This section will describe all the relevant changes and differences from Vanilla
 * Prime Evil Soul drop rate from Mephisto was increased to 1:19
 * Prime Evil Soul drop rate from Diablo was increased to 1:16
 * Prime Evil Soul drop rate from Baal was increased to 1:16
-* 
+* Splinter of the Void drops from Uber Ancients at 1:50 rate
+* Additional Splinter of the Void from Shadow of Mendeln map event at 1:50 rate
