@@ -150,3 +150,75 @@
 * Minimum item level: 55
 
 ***
+
+# Weapons
+
+## Swords
+
+### Nihlathak's Malice
+
+<img width="1048" height="982" alt="image" src="https://github.com/user-attachments/assets/1aaf95e0-7130-4765-91e5-340453e58295" />
+
+***
+
+* Base: Mythical Sword
+* Minimum item level: 87
+
+***
+
+## Wands
+
+### Rathma's Black Hand
+
+<img width="1391" height="803" alt="image" src="https://github.com/user-attachments/assets/fd227a6c-058a-4001-9479-d743b28746eb" />
+
+***
+
+* Drops exclusively from **Rathma** with **1/20** drop rate
+
+***
+
+## Sorceress class weapons
+
+### Glacial Mist
+
+<img width="915" height="865" alt="image" src="https://github.com/user-attachments/assets/109534e0-88b8-4d13-886c-02095c18dc2c" />
+
+***
+
+* Base: Dimensional shard
+* Ocurrence rate: 1
+* Minimum item level: 87
+
+***
+
+### Blazing Glory
+
+<img width="935" height="821" alt="image" src="https://github.com/user-attachments/assets/71e5e54d-4f22-4523-b864-78da1d4917ce" />
+
+***
+
+* Base: Dimensional shard
+* Ocurrence rate: 1
+* Minimum item level: 87
+
+***
+
+## Bows
+
+### Hailstorm
+
+<img width="1043" height="972" alt="image" src="https://github.com/user-attachments/assets/d06b922b-6674-4da2-8cf2-41c8b8ab2e89" />
+
+***
+
+* Base: Hydra Bow
+* Ocurrence rate: 1
+* Minimum item level: 87
+
+***
+
+
+
+
+
