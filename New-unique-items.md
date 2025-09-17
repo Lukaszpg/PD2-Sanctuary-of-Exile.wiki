@@ -89,3 +89,27 @@
 * Occurence rate: 1/40
 
 ***
+
+# Amulets
+
+### Defiance of Destiny
+
+<img width="1055" height="476" alt="image" src="https://github.com/user-attachments/assets/5035d729-4c0f-42e8-8c7e-6073485c12e9" />
+
+***
+
+* Minimum item level: 87
+* Occurence rate: 1
+
+***
+
+### Astramentis
+
+<img width="620" height="400" alt="image" src="https://github.com/user-attachments/assets/fbe79a03-5364-4b71-a260-710aed36ee87" />
+
+***
+
+* Minimum item level: 87
+* Occurence rate: 1
+
+***
