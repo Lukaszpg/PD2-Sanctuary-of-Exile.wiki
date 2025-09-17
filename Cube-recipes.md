@@ -119,6 +119,10 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 * Unique Mythical Jewel type can be re-rolled with 5x Demonic Cube + 1x Eternal Coin
 
+## Regular Jewel type re-rolling
+
+* Unique Regular Jewel type can be re-rolled with 1x Demonic Cube + 1x Eternal Coin
+
 ## Sacred Orb
 
 * Sacred Orb + runes to make a runeword = Sacred Orb of "Runeword Name"
