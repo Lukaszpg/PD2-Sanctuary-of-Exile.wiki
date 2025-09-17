@@ -117,4 +117,8 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 ## Sacred Orb
 
-* _REDACTED_ + Sacred Orb = Sacred Orb of _REDACTED_
+* Sacred Orb + runes to make a runeword = Sacred Orb of <Runeword Name>
+
+If you'd like to check what runes are required for particular runeword, please visit [vanilla PD2 wiki](https://wiki.projectdiablo2.com/wiki/All_Runewords).
+
+All currently implemented runewords that can be used with Sacred Orb are [here](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Sacred-Orbs-and-Sacred-Items).
