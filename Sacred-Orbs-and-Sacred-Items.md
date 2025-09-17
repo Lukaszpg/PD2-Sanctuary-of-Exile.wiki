@@ -1,4 +1,4 @@
-## What is a Sacred Orb?
+## What is a Sacred Orb and Sacred Item?
 
 Sacred Orbs are an exclusive drop from **T4 Dungeons** with a 1:4631 drop rate. This orb holds power to absorb power of a runeword, creating runeword imprint. This imprint can be further cubed with a unique or crafted item to transfer the runeword power to the item itself.
 
@@ -16,6 +16,8 @@ Other important informations about sacred items:
 * Sacred items can be corrupted
 * **IMPORTANT! Due to bug that I am unable to resolve, sometimes trying to make corrupted items sacred will crash the game**
 
-## What is a Sacred item?
+## Currently implemented Runewords
+
+Below you can find the runewords that are currently implemented in the game along with the modifiers they provide. If you'd like to check what runes are required for particular runeword, please visit [vanilla PD2 wiki](https://wiki.projectdiablo2.com/wiki/All_Runewords).
 
 
