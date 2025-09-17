@@ -19,7 +19,7 @@
 
 ***
 
-* Dropped exclusively by ** Lucion **
+* Dropped exclusively by **Lucion**
 * +1 All skill variant has 60% drop rate
 * +2 All skill variant has 27.27% drop rate
 * +3 All skill variant has 9.09% drop rate
