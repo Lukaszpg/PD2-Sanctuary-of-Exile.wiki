@@ -20,6 +20,8 @@ Other important informations about sacred items:
 
 Below you can find the runewords that are currently implemented in the game along with the modifiers they provide. If you'd like to check what runes are required for particular runeword, please visit [vanilla PD2 wiki](https://wiki.projectdiablo2.com/wiki/All_Runewords).
 
+Please notice that if a runeword is found on multiple item types, eg. you're making Phoenix for shields, then you have to add ANY shield of ANY rarity to the cube.
+
 ## Boots Sacred Orbs
 
 ### Sacred Orb of Tailwind
@@ -31,6 +33,8 @@ Below you can find the runewords that are currently implemented in the game alon
 ### Sacred Orb of Dream
 
 <img width="1134" height="554" alt="image" src="https://github.com/user-attachments/assets/2be8bc47-fd02-4587-a2fd-978bf9a46ec0" />
+
+Also needs helmet of any rarity in the recipe.
 
 ### Sacred Orb of Delirium
 
@@ -82,6 +86,8 @@ Below you can find the runewords that are currently implemented in the game alon
 
 <img width="1134" height="558" alt="image" src="https://github.com/user-attachments/assets/062dab90-4df2-42fa-8f26-40eba22f6ce2" />
 
+Also needs chest of any rarity in the recipe.
+
 ### Sacred Orb of Bramble
 
 <img width="1136" height="563" alt="image" src="https://github.com/user-attachments/assets/3071e498-e703-4a59-9b45-efd6953e2b18" />
@@ -89,6 +95,8 @@ Below you can find the runewords that are currently implemented in the game alon
 ### Sacred Orb of Fortitude
 
 <img width="1132" height="553" alt="image" src="https://github.com/user-attachments/assets/74bc148e-5d89-47fb-87be-6d6acf436c49" />
+
+Also needs chest of any rarity in the recipe.
 
 ### Sacred Orb of Innocence
 
@@ -116,13 +124,19 @@ Below you can find the runewords that are currently implemented in the game alon
 
 <img width="1134" height="558" alt="image" src="https://github.com/user-attachments/assets/2cffa9c5-6517-4992-b194-dddd84baa95a" />
 
+Also needs a shield of any rarity in the recipe.
+
 ### Sacred Orb of Dream
 
 <img width="1138" height="563" alt="image" src="https://github.com/user-attachments/assets/7d293236-8190-48c2-b7b7-cf03d12d6efb" />
 
+Also needs shield of any rarity in the recipe.
+
 ### Sacred Orb of Dragon
 
 <img width="1129" height="560" alt="image" src="https://github.com/user-attachments/assets/62c214fa-5289-4f98-a901-fc79c5073d44" />
+
+Also needs shield of any rarity in the recipe.
 
 ### Sacred Orb of Epiphany
 
@@ -131,6 +145,8 @@ Below you can find the runewords that are currently implemented in the game alon
 ### Sacred Orb of Phoenix
 
 <img width="1127" height="559" alt="image" src="https://github.com/user-attachments/assets/ff639576-fc55-45f6-8e21-3ede27812062" />
+
+Also needs shield of any rarity in the recipe.
 
 ### Sacred Orb of Shattered Wall
 
@@ -181,6 +197,8 @@ Below you can find the runewords that are currently implemented in the game alon
 ### Sacred Orb of Phoenix
 
 <img width="1378" height="593" alt="image" src="https://github.com/user-attachments/assets/a5627883-821c-4b69-84eb-85e56a6e702e" />
+
+Also needs any weapon of any rarity in the recipe.
 
 ### Sacred Orb of Last Wish
 
@@ -239,6 +257,8 @@ On casting is for staves only, but it does not fit in the description.
 ### Sacred Orb of Fortitude
 
 <img width="1129" height="552" alt="image" src="https://github.com/user-attachments/assets/f8ea0a75-6aa3-4952-8632-ae4d6a0ff7b7" />
+
+Also needs any weapon of any rarity in the recipe.
 
 ### Sacred Orb of Grief
 
