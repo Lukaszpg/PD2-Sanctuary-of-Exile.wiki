@@ -1,1 +1,91 @@
-WIP
+# Charms
+
+## Small charms
+
+### Cain's Wisdom
+
+<img width="806" height="360" alt="image" src="https://github.com/user-attachments/assets/d51670a1-5cdb-45aa-b49a-52b6479c02aa" />
+
+
+***
+
+* Made in the cube by combining all 4 essences dropping from Andariel, Duriel, Mephisto, Diablo and Baal.
+
+***
+
+### Voices
+
+<img width="555" height="398" alt="image" src="https://github.com/user-attachments/assets/83f4f349-3b84-4224-a65a-cfc3162b8362" />
+
+***
+
+* Dropped exclusively by ** Lucion **
+* +1 All skill variant has 60% drop rate
+* +2 All skill variant has 27.27% drop rate
+* +3 All skill variant has 9.09% drop rate
+* +4 All skill variant has 3.64% drop rate
+* Has 4 variants with +[1-4] to All skills
+
+***
+
+# Rings
+
+### Original Sin
+
+<img width="1579" height="640" alt="image" src="https://github.com/user-attachments/assets/f0f60340-bd47-4a73-8355-2ce35c1f0b12" />
+
+***
+
+* Drops exclusively from **Lucion** on any tier with **1/50** drop rate.
+
+***
+
+## Belts
+
+### Kratos Fury 
+
+<img width="1013" height="608" alt="image" src="https://github.com/user-attachments/assets/3b7a5443-0083-4054-839a-3d7caec30a16" />
+
+***
+
+* Base: Mythic Belt
+* Minimum item level: 87
+* Occurence rate: 34/40
+
+***
+
+### Mageblood (variant 1 - "2 flask")
+
+<img width="787" height="810" alt="image" src="https://github.com/user-attachments/assets/0dec23fa-68a4-4f29-9767-328a06da1230" />
+
+***
+
+* Base: Mythic Belt
+* Minimum item level: 87
+* Occurence rate: 3/40
+
+***
+
+### Mageblood (variant 2 - "3 flask")
+
+<img width="778" height="880" alt="image" src="https://github.com/user-attachments/assets/6a4e6555-247a-428f-95ac-0ae30c48a852" />
+
+***
+
+* Base: Mythic Belt
+* Minimum item level: 87
+* Occurence rate: 2/40
+
+***
+
+### Mageblood (variant 3 - "4 flask")
+
+<img width="773" height="951" alt="image" src="https://github.com/user-attachments/assets/de63c83b-8c92-49bb-8312-449fb47cfbd8" />
+
+***
+
+* Base: Mythic Belt
+* Minimum item level: 87
+* Occurence rate: 1/40
+
+***
