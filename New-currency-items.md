@@ -11,7 +11,7 @@ For recipes check [Cube Recipes](https://github.com/Lukaszpg/PD2-Sanctuary-of-Ex
 
 ## Jeweller's Prism
 
-<img width="996" height="248" alt="image" src="https://github.com/user-attachments/assets/3da16192-29ea-4386-8991-673030fcba94" />
+<img width="1348" height="288" alt="image" src="https://github.com/user-attachments/assets/ddcfb94a-60a3-4a73-85c3-1cf60c3e549b" />
 
 **Drop source:** 
 * Bought from vendors for 1 milion
@@ -77,7 +77,7 @@ For additional recipes check [Cube Recipes#Divine Orb](https://github.com/Lukasz
 
 ## Sacred Orb
 
-<img width="1000" height="250" alt="image" src="https://github.com/user-attachments/assets/d5fcf042-4335-43ed-835f-48357f93e111" />
+<img width="1348" height="288" alt="image" src="https://github.com/user-attachments/assets/be91b0ba-0a6b-4f9d-b70e-91d3aee523b1" />
 
 **Max stack:** 50
 
@@ -85,3 +85,5 @@ For additional recipes check [Cube Recipes#Divine Orb](https://github.com/Lukasz
 * T4 Dungeons
 
 For additional recipes check [Cube Recipes#Sacred Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#sacred-orb).
+
+To view what runewords can be used with Sacred Orb, visit "[Sacred Orbs and Sacred Items](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Sacred-Orbs-and-Sacred-Items)".
