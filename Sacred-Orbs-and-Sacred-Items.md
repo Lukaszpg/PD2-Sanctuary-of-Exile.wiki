@@ -20,6 +20,12 @@ Other important informations about sacred items:
 
 Below you can find the runewords that are currently implemented in the game along with the modifiers they provide. If you'd like to check what runes are required for particular runeword, please visit [vanilla PD2 wiki](https://wiki.projectdiablo2.com/wiki/All_Runewords).
 
+## Boots Sacred Orbs
+
+### Sacred Orb of Tailwind
+
+<img width="1134" height="523" alt="image" src="https://github.com/user-attachments/assets/ffe9a87d-5888-44be-8b26-95be2e44a890" />
+
 ## Helmet Sacred Orbs
 
 ### Sacred Orb of Dream
@@ -184,8 +190,89 @@ Below you can find the runewords that are currently implemented in the game alon
 
 <img width="1128" height="558" alt="image" src="https://github.com/user-attachments/assets/b2ab4502-a522-4901-ad13-8ab72b1ab80a" />
 
+### Sacred Orb of Destruction
 
+<img width="1241" height="747" alt="image" src="https://github.com/user-attachments/assets/9366b069-a5c6-44b3-9705-a5fa458c7f6e" />
 
+On casting is for staves only, but it does not fit in the description.
+
+### Sacred Orb of Faith
+
+<img width="1128" height="555" alt="image" src="https://github.com/user-attachments/assets/7d1586dc-cdaa-4326-b11d-045b3c0d1a9a" />
+
+### Sacred Orb of Ice
+
+<img width="1135" height="553" alt="image" src="https://github.com/user-attachments/assets/016088e7-5374-4643-b539-b47e77a94e3c" />
+
+### Sacred Orb of Brand
+
+<img width="1134" height="554" alt="image" src="https://github.com/user-attachments/assets/ed4715f1-91bd-44c8-91eb-5981b39cc575" />
+
+### Sacred Orb of Wrath
+
+<img width="1137" height="517" alt="image" src="https://github.com/user-attachments/assets/a5f698e3-d62d-4f8c-a4fa-cc9546255b5a" />
+
+### Sacred Orb of Beast
+
+<img width="1148" height="518" alt="image" src="https://github.com/user-attachments/assets/18e67246-9a7b-41fe-af9d-14bf658c2404" />
+
+### Sacred Orb of Eternity
+
+<img width="1136" height="559" alt="image" src="https://github.com/user-attachments/assets/38253930-80e5-4501-9030-82365c9f192d" />
+
+### Sacred Orb of Infinity
+
+<img width="1483" height="450" alt="image" src="https://github.com/user-attachments/assets/277597dc-d873-4ab5-9583-86e4d33a21ef" />
+
+### Sacred Orb of Fury
+
+<img width="1130" height="554" alt="image" src="https://github.com/user-attachments/assets/d40f3ccd-3f57-45ac-99e1-8caebd10f3d4" />
+
+### Sacred Orb of Famine
+
+<img width="1130" height="637" alt="image" src="https://github.com/user-attachments/assets/d5c91105-d04a-4185-b593-d7ec71674aa3" />
+
+### Sacred Orb of Wind
+
+<img width="1730" height="460" alt="image" src="https://github.com/user-attachments/assets/129ea198-e27d-4d57-83d7-36fcaec04712" />
+
+### Sacred Orb of Fortitude
+
+<img width="1129" height="552" alt="image" src="https://github.com/user-attachments/assets/f8ea0a75-6aa3-4952-8632-ae4d6a0ff7b7" />
+
+### Sacred Orb of Grief
+
+<img width="1125" height="527" alt="image" src="https://github.com/user-attachments/assets/a7f484fd-73eb-4277-9a86-ec227335df63" />
+
+Minimum damage and maximum damage are displayed as one mod, but are two separate mods, hence the orb appears to have only 3 mods instead of 4.
+
+### Sacred Orb of Kingslayer
+
+<img width="1142" height="518" alt="image" src="https://github.com/user-attachments/assets/c6ea6fe4-5023-44de-8155-86ffbebcea9b" />
+
+### Sacred Orb of Oak (Heart of the Oak)
+
+<img width="1132" height="521" alt="image" src="https://github.com/user-attachments/assets/1b6ec7d6-e344-4086-866f-f43aff2b1143" />
+
+### Sacred Orb of Arms
+
+<img width="1140" height="518" alt="image" src="https://github.com/user-attachments/assets/df0687cd-05d2-4d69-92e9-13af746b49f3" />
+
+### Sacred Orb of Death
+
+<img width="1134" height="517" alt="image" src="https://github.com/user-attachments/assets/947bc48c-09eb-42fa-b4ca-46faadaff6fa" />
+
+### Sacred Orb of Chaos
+
+<img width="1138" height="516" alt="image" src="https://github.com/user-attachments/assets/93a13af6-5f2a-46e4-9743-814892b721c3" />
+
+### Sacred Orb of Desolation
+
+<img width="1133" height="519" alt="image" src="https://github.com/user-attachments/assets/96898a67-9f51-492c-8f1c-2e49fd9939d3" />
+
+### Sacred Orb of White
+
+<img width="1141" height="524" alt="image" src="https://github.com/user-attachments/assets/4909bbb4-a1f7-4044-9999-79412482b94b" />
 
 
 
