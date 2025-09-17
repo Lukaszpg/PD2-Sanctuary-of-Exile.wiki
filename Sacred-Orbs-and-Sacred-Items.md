@@ -144,6 +144,48 @@ Below you can find the runewords that are currently implemented in the game alon
 
 <img width="1132" height="553" alt="image" src="https://github.com/user-attachments/assets/30cc1406-8949-4d0f-9c37-07778dd98bfa" />
 
+### Sacred Orb of Dying (Breath of the Dying)
+
+<img width="1133" height="553" alt="image" src="https://github.com/user-attachments/assets/9a4573ae-87bd-4e1c-875c-a4552ab70dc1" />
+
+### Sacred Orb of Justice
+
+<img width="1133" height="564" alt="image" src="https://github.com/user-attachments/assets/49ec05a4-2f91-42ab-af71-59e7633f82c7" />
+
+### Sacred Orb of Doom
+
+<img width="1377" height="795" alt="image" src="https://github.com/user-attachments/assets/f31d4986-9ade-423b-b414-f08c6a9d94a5" />
+
+### Sacred Orb of Pride
+
+<img width="1268" height="556" alt="image" src="https://github.com/user-attachments/assets/bcf6bca2-9826-441a-9681-ef8c64c7aea8" />
+
+### Sacred Orb of Plague
+
+<img width="1125" height="558" alt="image" src="https://github.com/user-attachments/assets/67a3887d-6e06-4d6d-98e4-dd836a5d936c" />
+
+### Sacred Orb of Mist
+
+<img width="1123" height="554" alt="image" src="https://github.com/user-attachments/assets/6ce4e0db-ad68-4bac-a5e1-bf0989c2181a" />
+
+### Sacred Orb of Dominion
+
+<img width="1136" height="562" alt="image" src="https://github.com/user-attachments/assets/bcfc3b89-9a24-423c-bc99-f608ff02ed1e" />
+
+### Sacred Orb of Phoenix
+
+<img width="1378" height="593" alt="image" src="https://github.com/user-attachments/assets/a5627883-821c-4b69-84eb-85e56a6e702e" />
+
+### Sacred Orb of Last Wish
+
+<img width="1132" height="551" alt="image" src="https://github.com/user-attachments/assets/c7e2a065-06d3-4513-8d74-1b1c15e48f31" />
+
+### Sacred Orb of Rapture
+
+<img width="1128" height="558" alt="image" src="https://github.com/user-attachments/assets/b2ab4502-a522-4901-ad13-8ab72b1ab80a" />
+
+
+
 
 
 
