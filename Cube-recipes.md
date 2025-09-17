@@ -115,6 +115,10 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 * Magic/Rare Mythical Jewels can be re-rolled with 3x perfect gem. Preserves the item level
 
+## Mythical Jewel type re-rolling
+
+* Unique Mythical Jewel type can be re-rolled with 5x Demonic Cube + 1x Eternal Coin
+
 ## Sacred Orb
 
 * Sacred Orb + runes to make a runeword = Sacred Orb of "Runeword Name"
