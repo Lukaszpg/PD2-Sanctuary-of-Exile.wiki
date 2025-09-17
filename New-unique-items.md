@@ -113,3 +113,40 @@
 * Occurence rate: 1
 
 ***
+
+# Shields
+
+### The Oppressor
+
+<img width="900" height="889" alt="image" src="https://github.com/user-attachments/assets/b2aee370-6da6-4f51-a837-09c04ebc623e" />
+
+***
+
+* Base: Elegant Round Shield
+* Minimum item level: 87
+* Occurence rate: 8/9
+
+***
+
+### The Squire
+
+<img width="1131" height="872" alt="image" src="https://github.com/user-attachments/assets/901c43ea-a05d-4c4d-bc14-403a800b54e6" />
+
+***
+
+* Base: Elegant Round Shield
+* Minimum item level: 87
+* Occurence rate: 1/9
+
+***
+
+### Manstorm
+
+<img width="1184" height="962" alt="image" src="https://github.com/user-attachments/assets/0c7fc70d-b009-4e95-8df9-2020861f159d" />
+
+***
+
+* Base: Baroque Round Shield
+* Minimum item level: 55
+
+***
