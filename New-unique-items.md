@@ -153,6 +153,22 @@
 
 # Weapons
 
+## Maces
+
+### Mjölner
+
+<img width="1115" height="930" alt="image" src="https://github.com/user-attachments/assets/13dfb5c9-133c-476a-92fa-ec3e75554918" />
+
+
+***
+
+* Base: Thunder Maul
+* Occurrence: 1/9
+* Minimum item level: 87
+* You're worthy is just a flavor mod and does nothing.
+
+***
+
 ## Swords
 
 ### Nihlathak's Malice
