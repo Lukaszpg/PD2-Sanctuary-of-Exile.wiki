@@ -2,6 +2,10 @@
 
 New socketables have been introduced to the game - Mythic Jewels. This is Hell only drop that has an exclusive tier of affixes. These affixes have higher values than the best tier found on regular jewels. Some of the below affixes may not be even found on regular jewels.
 
+## Item code
+
+Item code is `mjw`.
+
 ## New mythic exclusive prefixes
 
 * Impenetrable - defence +[79-92]
