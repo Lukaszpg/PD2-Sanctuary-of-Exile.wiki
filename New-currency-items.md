@@ -1,3 +1,18 @@
+## New item codes
+
+* Mythic orb - mfo
+* Divine orb - divo
+* Exalted orb - exo
+* Gheed's Curious Box - gcbx
+* Charsi's Crafting Box - ccbx
+* Eternal coin - ncoi
+* Sacred Orb - sror
+* Cartographer's Chisel - ccsl
+* Cartographer's Chisel of Avarice - ccsa
+* Cartographer's Chisel of Procurement - ccpr
+* Cartographer's Chisel of Proliferation - ccpl
+* Jeweller's Prism - jewp
+
 ## Eternal Coin 
 
 <img width="728" height="282" alt="image" src="https://github.com/user-attachments/assets/ce236a1b-1da6-4c62-8952-36a4d79f5135" />
