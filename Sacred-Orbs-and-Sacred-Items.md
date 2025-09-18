@@ -240,7 +240,7 @@ On casting is for staves only, but it does not fit in the description.
 
 ### Sacred Orb of Infinity
 
-<img width="1483" height="450" alt="image" src="https://github.com/user-attachments/assets/277597dc-d873-4ab5-9583-86e4d33a21ef" />
+<img width="1483" height="461" alt="image" src="https://github.com/user-attachments/assets/d5dc2a4c-e1f0-4d1f-8f8b-78af300b1879" />
 
 ### Sacred Orb of Fury
 
