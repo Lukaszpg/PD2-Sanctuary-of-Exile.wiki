@@ -103,4 +103,38 @@ For additional recipes check [Cube Recipes#Sacred Orb](https://github.com/Lukasz
 
 To view what runewords can be used with Sacred Orb, visit "[Sacred Orbs and Sacred Items](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Sacred-Orbs-and-Sacred-Items)".
 
+## Cartographer's Chisel
 
+<img width="1149" height="554" alt="image" src="https://github.com/user-attachments/assets/c93b9c79-20c1-4730-9952-76fbac078a1a" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* Bought from Anya for 250k
+
+## Cartographer's Chisel of Avarice
+
+<img width="1131" height="431" alt="image" src="https://github.com/user-attachments/assets/96829860-5886-4fac-99e6-bcbaf90d23d0" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T1-T4 maps
+
+## Cartographer's Chisel of Procurement
+
+<img width="1132" height="434" alt="image" src="https://github.com/user-attachments/assets/5697a815-84af-4b94-aebc-8a7ab0c0a990" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T1-T4 maps
+
+## Cartographer's Chisel of Proliferation
+
+<img width="1131" height="487" alt="image" src="https://github.com/user-attachments/assets/06ca1fbc-6cdb-4876-bf14-b51456f0c638" />
+
+**Max stack:** 50
+
+**Drop source:** 
+* T1-T4 maps
