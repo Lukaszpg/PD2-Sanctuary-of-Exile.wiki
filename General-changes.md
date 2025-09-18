@@ -1,5 +1,18 @@
 # Armor and weapon changes
 
+## Boots sockets
+
+Boots are now eligible to have sockets. 
+
+* Normal boots can have up to 1 socket
+* Exceptional boots can have up to 2 sockets
+    * Larzuk's Puzzle Piece and Larzuk's Puzzle Box will always give 1 socket
+    * 1 or 2 sockets are added as a result of Corruption
+* Elite boots can have up to 3 sockets
+    * Larzuk's Puzzle Piece and Larzuk's Puzzle Box will always give 1 to 2 socket
+    * 1, 2 or 3 sockets are added as a result of Corruption
+* Socketable socketed in boots count as socketed in helmet/chest
+
 # Charm changes
 
 # Jewel changes
