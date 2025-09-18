@@ -102,3 +102,5 @@ For additional recipes check [Cube Recipes#Divine Orb](https://github.com/Lukasz
 For additional recipes check [Cube Recipes#Sacred Orb](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Cube-recipes#sacred-orb).
 
 To view what runewords can be used with Sacred Orb, visit "[Sacred Orbs and Sacred Items](https://github.com/Lukaszpg/PD2-Sanctuary-of-Exile/wiki/Sacred-Orbs-and-Sacred-Items)".
+
+
