@@ -125,7 +125,7 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 ## Sacred Orb
 
-* Sacred Orb + runes to make a runeword = Sacred Orb of "Runeword Name"
+* Sacred Orb + runes to make a runeword (in stacked form) = Sacred Orb of "Runeword Name"
 
 If you'd like to check what runes are required for particular runeword, please visit [vanilla PD2 wiki](https://wiki.projectdiablo2.com/wiki/All_Runewords).
 
