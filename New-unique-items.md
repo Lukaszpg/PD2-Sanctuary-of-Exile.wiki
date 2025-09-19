@@ -9,7 +9,7 @@
 
 ***
 
-* Made in the cube by combining all 4 essences dropping from Andariel, Duriel, Mephisto, Diablo and Baal.
+* Made in the cube by combining all 4 essences dropping from Andariel, Duriel, Mephisto, Diablo and Baal and a small magic charm.
 
 ***
 
