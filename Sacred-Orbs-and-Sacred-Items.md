@@ -4,7 +4,7 @@ Sacred Orbs are an exclusive drop from **T4 Dungeons** with a 1:4631 drop rate. 
 
 Cube recipe is as follows: 
 
-`Sacred Orb + runes to make a runeword = Sacred Orb of <Runeword Name>`
+`Sacred Orb + runes to make a runeword (in stacked form) = Sacred Orb of <Runeword Name>`
 
 Other important informations about sacred items: 
 
