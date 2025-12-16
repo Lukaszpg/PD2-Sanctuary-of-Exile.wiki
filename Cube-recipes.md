@@ -1,13 +1,14 @@
 ## Larzuk's Puzzle Piece & Box Socketing changes
 
 * Larzuk's Puzzle Piece and Box can be used ro re-roll the number of sockets on an item, destroying the contents of the sockets
+* Larzuk's Puzzle Piece and Puzzle Box will now roll up to a max sockets on given item type
 
 ## Unsocketing items, preserving the sockets
 
-You can now remove any item socket contents while preserving said content using Larzuk's Mallus (item sold by Larzuk in any act for 250k gold).
+* You can now remove any item socket contents while preserving said content using Larzuk's Mallus (item sold by Larzuk in any act for 250k gold)
 * Larzuk’s Malus + Socketed Item = Used item with socket contents removed (preserves the contents)
-
-Works with all socketable items, including **RUNEWORDS**.
+* Works with all socketable items, including **RUNEWORDS**
+* The item cannot be **CORRUPTED**
 
 ## Rune downgrading
 
@@ -16,7 +17,6 @@ Runes can be downgraded to a rune of lower tier using below recipes. All runes c
 * Eld to Pul + Key = 3x lower rune
 * Um to Ber + Key = 1x lower rune
 * Sur to Zod + 1x Eternal Coin = 1x lower rune
-
 
 ## Exalted Orb
 * Normal/superior/magic/rare non-corrupted base item + Exalted Orb = Set Item on that item base
@@ -65,7 +65,8 @@ Ring/Amulets have to be cubed TWICE for final outcome.
     * Wisp Projector - 1
 
 * 5 jewel fragments + Divine Orb = random unique regular jewel
-* Magic/Rare Mythical Jewel + 5x Divine Orb = random unique mythical jewel
+* Magic/Rare Mythical Jewel + Divine Orb = random unique mythical jewel
+* Magic Ornate Charm + 3x Divine ORb = random unique ornate charm
 
 Ring/Amulets have to be cubed TWICE for final outcome.
 
@@ -77,12 +78,25 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 ## Gheed's Curious Box
 
-* Cube it TWICE to receive random stack of 50 perfect gems or 50 jewel fragments
+* Cube it TWICE to receive random stack of 50 perfect gems
 * Drops in Hell and maps
 
 ## Charsi's Crafting Box
 
-* Cube it TWICE to receive random 5 crafting infusions (13.2% chance) or 5 catalyst shards (7.6% chance)
+* Cube it TWICE to receive random 5 crafting infusions
+* Drops in Hell and maps
+
+## Cartographer's Box
+
+* Cube it TWICE to receive random 5 map currency from:
+    * Cartographer's Chisel of Avarice
+    * Cartographer's Chisel of Procuerement
+    * Catalyst Shard
+    * Glyph of Adversaries
+    * Glyph of Nemeses
+    * Glyph of Corruption
+    * Glyph of Moo
+    * Glyph of Monstrous Lineage
 * Drops in Hell and maps
 
 ## Uber Tristram mini-ubers portals
@@ -114,14 +128,19 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 ## Mythical Jewel re-rolling
 
 * Magic/Rare Mythical Jewels can be re-rolled with 3x perfect gem. Preserves the item level
+* DO NOT USE PERFECT SKULL TO RE-ROLL, AS THIS WILL LOWER THE ILVL OF THE ITEM. IT IS HARDCODED BEHAVIOUR AND CANNOT BE CHANGED
 
-## Mythical Jewel type re-rolling
+## Unique Mythical Jewel type re-rolling
 
 * Unique Mythical Jewel type can be re-rolled with 5x Demonic Cube + 1x Eternal Coin
 
-## Regular Jewel type re-rolling
+## Unique Regular Jewel type re-rolling
 
 * Unique Regular Jewel type can be re-rolled with 1x Demonic Cube + 1x Eternal Coin
+
+## Unique Ornate Charm type re-rolling 
+
+* Unique Ornate Charm type can be re-rolled with 5x Demonic Cube + 1x Eternal Coin
 
 ## Sacred Orb
 
