@@ -1,3 +1,11 @@
+## General changes
+
+* Due to vendor selling gems, it’s no longer possible to cube from normal to flawless gems
+
+## Armageddon Blade
+
+* You can now create Armageddon Blade in the cube - the recipe is Phase Blade + 5 divine orb + Eternal Coin
+
 ## Larzuk's Puzzle Piece & Box Socketing changes
 
 * Larzuk's Puzzle Piece and Box can be used ro re-roll the number of sockets on an item, destroying the contents of the sockets
@@ -125,10 +133,12 @@ Ring/Amulets have to be cubed TWICE for final outcome.
 
 * Regular/Mythic Magic jewel + Jeweller's Prism = Rare Regular/Mythic jewel
 
-## Mythical Jewel re-rolling
+## Mythical Jewel recipes
 
 * Magic/Rare Mythical Jewels can be re-rolled with 3x perfect gem. Preserves the item level
-* DO NOT USE PERFECT SKULL TO RE-ROLL, AS THIS WILL LOWER THE ILVL OF THE ITEM. IT IS HARDCODED BEHAVIOUR AND CANNOT BE CHANGED
+    * DO NOT USE PERFECT SKULL TO RE-ROLL, AS THIS WILL LOWER THE ILVL OF THE ITEM. IT IS HARDCODED BEHAVIOUR AND CANNOT BE CHANGED
+
+* Mythical Jewel can be cubed with a key to receive 5 jewel fragments - recipe is Magic/Rare Mythical Jewel + Key = 5 Jewel Fragments. Works with up to 10 jewels at one time
 
 ## Unique Mythical Jewel type re-rolling
 
