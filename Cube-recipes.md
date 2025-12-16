@@ -1,6 +1,8 @@
 ## General changes
 
 * Due to vendor selling gems, it’s no longer possible to cube from normal to flawless gems
+* Due to Akara selling Nef runes, upgrade recipe from Nef to Eth has been disabled
+* Scarabs are no longer used to create T4 Dungeons
 
 ## Armageddon Blade
 
