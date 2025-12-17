@@ -39,7 +39,7 @@
 ## Defiance
 * Now receives +1% to maximum Physical Resistance per 10 levels
 
-## Divine Judgement:
+## Divine Judgement
 * Entirely new skill that was has replaced “Holy Nova”
 * Requires level 30
 * Hitting the enemy creates holy ground that deals magic damage over time and regenerates your HP
