@@ -36,7 +36,7 @@
 
 # Paladin
 
-## Defiance:
+## Defiance
 * Now receives +1% to maximum Physical Resistance per 10 levels
 
 ## Divine Judgement:
@@ -55,7 +55,7 @@
     * +25% at level 1
     * +20% per level
 
-## Holy Sword:
+## Holy Sword
 * No longer requires two handed sword to function - now works with every melee weapon type
 * No longer only adds % damage to undead and demons - now adds damage % to all enemies, but at half rate as before:
 * From 25% on first level to 12% on first level
@@ -106,13 +106,13 @@
 
 # Barbarian
 
-## Natural resistance:
+## Natural resistance
 * Now also reduces poison length at the same rate as resistances (with diminishing returns; poison length reduced by 63% at level 20)
 
-## Iron Skin:
+## Iron Skin
 * Now adds 1% maximum fire, cold and lightning resistance every 10 base levels
 
-## Perforate:
+## Perforate
 * Entirely new skill that replaced “Stun”
 * Requires level 6
 * Strike the enemy, unearthing spikes from the ground, that move forward and deal damage to enemies
@@ -127,7 +127,7 @@
     * +25% at level 1
     * +20% per level
 
-## Frenzy:
+## Frenzy
 * No longer requires two weapons to work
 * Synergy changed from Perforate to Bash
 
