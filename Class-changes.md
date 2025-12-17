@@ -71,10 +71,6 @@
 
 # Amazon
 
-## Guided Arrow
-* Removed from the game
-## Charged Strike
-* Removed from the game
 ## Tornado Shot
 * New skill that replaced Guided Arrow
 * Shoots a projectile that creates a tornado at the end of its range or on collision, that lingers for 1 second
